@@ -1,2 +1,1 @@
-# Agile-Team-Project
-Mini Project For Agile Project
+Ishpreet Singh
